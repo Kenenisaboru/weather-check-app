@@ -1,0 +1,149 @@
+/* Basic layout and styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background: #222;
+  background-image: url('https://source.unsplash.com/1600x900/?landscape');
+  background-size: cover;
+  background-position: center;
+  font-size: 120%;
+  color: white;
+}
+
+.card {
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 1.6em;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 480px;
+  margin: 1em;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+button.search-button {
+  margin: 0.5em;
+  border-radius: 50%;
+  border: none;
+  height: 44px;
+  width: 44px;
+  outline: none;
+  background: rgba(124,124,124,0.18);
+  color: white;
+  cursor: pointer;
+  transition: 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+input.search-bar {
+  border: none;
+  outline: none;
+  padding: 0.4em 1em;
+  border-radius: 24px;
+  background: rgba(124,124,124,0.18);
+  color: white;
+  font-family: inherit;
+  font-size: 105%;
+  width: calc(100% - 100px);
+  min-width: 140px;
+}
+
+button.search-button:hover {
+  background: rgba(124,124,124,0.35);
+}
+
+h1.temp {
+  margin: 0;
+  margin-bottom: 0.4em;
+  font-size: 2.25rem;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  text-transform: capitalize;
+}
+
+.weather.loading {
+  opacity: 0.6;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+}
+
+.humidity, .wind {
+  margin-top: 0.25rem;
+}
+
+/* Error message */
+.error {
+  margin-top: 0.75rem;
+  color: #ffdddd;
+  background: rgba(255,0,0,0.08);
+  padding: 0.5rem;
+  border-radius: 8px;
+  display: none;
+  font-size: 0.95rem;
+}
+.error.visible {
+  display: block;
+}
+
+
+.apikey-area {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+.apikey-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+  align-items: center;
+}
+.apikey-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.06);
+  color: white;
+  outline: none;
+}
+.btn {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(124,124,124,0.18);
+  color: white;
+  cursor: pointer;
+}
+.btn.alt {
+  background: rgba(255,255,255,0.06);
+}
+.apikey-hint {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #bbb;
+}
+.apikey-hint a { color: #cfefff; text-decoration: underline; }
